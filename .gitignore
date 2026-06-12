@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+package-lock.json
+
+# Chave de conta de serviço do Firebase (NUNCA versionar)
+serviceAccount.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Dumps do Firestore (dados reais — mantém só a pasta, ignora o conteúdo)
+backups/*
+!backups/.gitkeep
+export/*
+!export/.gitkeep

@@ -1,0 +1,31 @@
+{
+  "name": "firestore_controler",
+  "version": "1.0.0",
+  "description": "Ferramenta de linha de comando para exportar, importar e apagar coleções do Cloud Firestore (Firebase), com interface interativa de terminal.",
+  "main": "firestore.js",
+  "scripts": {
+    "start": "node firestore.js",
+    "doctor": "node doctor.js",
+    "export": "node firestore.js export",
+    "import": "node firestore.js import",
+    "delete": "node firestore.js delete"
+  },
+  "keywords": [
+    "firestore",
+    "firebase",
+    "backup",
+    "export",
+    "import",
+    "CLI",
+    "TUI"
+  ],
+  "author": "Pedro Chavier <devgptpacc@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.10.0"
+  }
+}
